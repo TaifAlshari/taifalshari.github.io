@@ -103,6 +103,7 @@ img{max-width:100%;display:block}
 .f:hover:not(.open)~.f>div{transform:translateY(9px)}}
 .f:not(.open):has(:active,:focus-visible)>div{transform:translateY(-16px)}.f:not(.open):has(:active,:focus-visible) .pp i{transform:translateY(-34px) rotate(var(--r))}
 .open .pp i{transform:translateY(-26px) rotate(var(--r))}
+@media(hover:none){.f.lift:not(.open)>div{transform:perspective(900px) translateY(-24px) rotateX(-2.5deg)}.f.lift:not(.open)~.f:not(.lift)>div{transform:translateY(7px)}.f.lift:not(.open) .body{box-shadow:0 -12px 26px #3a241838,inset 0 1px #ffffff80}.f.lift:not(.open) .pp i{transform:translateY(-42px) rotate(var(--r))}.f.lift:not(.open) .pp i:first-child{transform:translateY(-30px) rotate(var(--r))}.f .hd,.f .tab{-webkit-tap-highlight-color:transparent;touch-action:manipulation}}
 @media(max-width:600px){.f~.f{margin-top:-74px}.hd span{display:none}.hd{min-height:80px}.sheet{margin-inline:8px;padding:22px 16px}.pp{width:34%}.f{--x:0!important}.tab{margin-inline-start:10px}.pp{--pe:16px!important;inset-inline:auto 16px}}
 .lead{font:400 clamp(24px,3.2vw,36px)/1.3 var(--serif);max-width:24em}
 .two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:22px 48px;margin-top:26px}
@@ -284,9 +285,21 @@ const calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
 const open=f=>{const was=fs.find(x=>x!==f&&x.classList.contains('open'));
  if(was){const c=was.querySelector('.fold'),y=f.getBoundingClientRect().top;c.style.transition='none';show(was,false);c.offsetHeight;c.style.transition='';scrollBy({top:f.getBoundingClientRect().top-y,behavior:'instant'})}
  show(f,true);setTimeout(()=>f.scrollIntoView({behavior:calm?'auto':'smooth',block:'start'}),60);if(f.id==='projects')setTimeout(fogUp,80)};
-fs.forEach(f=>{const t=()=>f.classList.contains('open')?show(f,false):open(f);f.querySelector('.hd').onclick=t;f.querySelector('.tab').onclick=t;f.querySelector('.tab').style.cursor='pointer'});
+fs.forEach(f=>{const t=()=>f.classList.contains('open')?show(f,false):touch?setTimeout(open,170,f):open(f);f.querySelector('.hd').onclick=t;f.querySelector('.tab').onclick=t;f.querySelector('.tab').style.cursor='pointer'});
 const go=()=>{const f=fs.find(x=>'#'+x.id===location.hash);if(f&&!f.classList.contains('open'))open(f)};
 $$('a[href="#projects"]').forEach(a=>a.addEventListener('click',()=>{if(location.hash==='#projects')go()}));
+
+// touch screens have no hover: the folder under the finger lifts, and while scrolling the one nearest the middle does
+const touch=matchMedia('(hover:none)').matches&&!calm;
+if(touch){let q=0,held=null,t=0,wave=true;const up=on=>fs.forEach(f=>f.classList.toggle('lift',f===on));
+ const mid=()=>{q=0;if(held||wave)return;const y=innerHeight*.55,busy=fs.some(f=>f.classList.contains('open')),end=fs.at(-1).getBoundingClientRect().bottom;
+  up(busy||end<y?null:fs.filter(f=>f.getBoundingClientRect().top<=y).at(-1))};
+ const ask=()=>{q||=requestAnimationFrame(mid)},stack=$('#stack');
+ stack.addEventListener('touchstart',e=>{const f=e.target.closest('.f');if(!f||f.classList.contains('open'))return;wave=false;clearTimeout(t);held=f;up(f)},{passive:true});
+ for(const n of['touchend','touchcancel'])stack.addEventListener(n,()=>{clearTimeout(t);t=setTimeout(()=>{held=null;ask()},450)},{passive:true});
+ addEventListener('scroll',()=>{wave=false;ask()},{passive:true});addEventListener('resize',ask);
+ // a short ripple on arrival shows that the folders move
+ fs.forEach((f,i)=>setTimeout(()=>{if(wave)up(f)},700+i*170));setTimeout(()=>{if(wave){up(null);wave=false}},700+fs.length*170+120)}
 
 // menu
 const menu=on=>{$('#links').classList.toggle('on',on);$('#burger').setAttribute('aria-expanded',on)};
