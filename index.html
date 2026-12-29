@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Taif Al Shari</title>
+<meta property="og:title" content="Taif Al Shari">
+<meta property="og:description" content="Building ideas at the intersection of intelligence and technology.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-50 -50 100 100'%3E%3Cpath fill='%2354202a' d='M0-50 6-15 30-30 15-6 50 0 15 6 30 30 6 15 0 50-6 15-30 30-15 6-50 0-15-6-30-30-6-15Z'/%3E%3C/svg%3E">
+<meta name="description" content="Taif Al Shari, Computer Science professional in artificial intelligence, computer vision and software development. Projects, experience and certifications.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600&family=Manrope:wght@400;500;600;700&family=Playfair+Display:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--cream:#f7f2e9;--ink:#292725;--soft:#5d5750;--sheet:#fffcf6;--line:#29272526;--wine:#54202a;--gut:max(16px,4vw);--serif:"Playfair Display","Amiri",Georgia,serif;--sans:"Manrope","IBM Plex Sans Arabic",system-ui,sans-serif}
+html[lang=ar]{--serif:"Amiri","Playfair Display",serif;--sans:"IBM Plex Sans Arabic","Manrope",sans-serif}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;color-scheme:light;background:var(--cream) url(grain.png);color:var(--ink);font:16px/1.65 var(--sans);overflow-x:clip}
+h1,h2,h3,p,ul,dl,dd{margin:0;padding:0}ul{list-style:none}
+h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.12;text-wrap:balance}html[lang=ar] :is(h1,h2,h3){line-height:1.4}
+a{color:inherit;text-underline-offset:4px}button{font:inherit;color:inherit;cursor:pointer}
+img{max-width:100%;display:block}
+:focus-visible{outline:3px solid var(--wine);outline-offset:3px;border-radius:6px}
+.wrap{width:min(1120px,100% - 2*var(--gut));margin-inline:auto}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.nav{position:sticky;top:0;z-index:50;background:#f7f2e9f2;border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;gap:8px;min-height:68px}
+.brand{font:500 22px/1.2 var(--serif);text-decoration:none;margin-inline-end:auto;white-space:nowrap}
+.links{display:flex;align-items:center}
+.links a,.lang{font-size:15px;font-weight:500;text-decoration:none;padding:0 16px;min-height:44px;display:flex;align-items:center;background:none;border:0;white-space:nowrap}
+.links a+a{box-shadow:inset 1px 0 var(--line)}[dir=rtl] .links a+a{box-shadow:inset -1px 0 var(--line)}
+.links a:hover,.lang:hover{text-decoration:underline}
+.btn{display:inline-flex;align-items:center;gap:9px;min-height:44px;padding:0 20px;border-radius:99px;border:0;background:var(--ink);color:#fff;font-weight:600;font-size:15px;text-decoration:none;white-space:nowrap;transition:background .2s}.btn:hover{background:var(--wine)}
+.btn svg,.dock svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.burger{display:none;width:44px;height:44px;border:0;background:none;padding:11px}.burger svg{width:22px;stroke:currentColor;stroke-width:1.8;stroke-linecap:round}
+@media(max-width:820px){.nav .wrap{flex-wrap:wrap;min-height:60px;gap:0}.burger{display:block}.nav .btn{display:none}.links{display:none;order:9;width:100%;flex-direction:column;align-items:stretch;padding-bottom:10px}.links.on{display:flex}.links a{padding:0;min-height:48px;border-top:1px solid var(--line)}.links a+a{box-shadow:none!important}}
+</style>
+<header class="nav" id="home"><div class="wrap">
+<a class="brand" href="#home" data-ar="طيف آل شري">Taif Al Shari</a>
+<nav class="links" id="links" aria-label="Main"><a href="#home" data-ar="الرئيسية">Home</a><a href="#projects" data-ar="المشاريع">Projects</a><a href="https://www.linkedin.com/in/taif-al-shari-978aa4322" target="_blank" rel="noopener" data-ar="لينكدإن">LinkedIn</a><a href="#contact" data-ar="تواصل">Contact</a></nav>
+<button class="lang" id="lang" type="button" lang="ar">العربية</button>
+<a class="btn cv" href="#"><svg viewBox="0 0 24 24"><path d="M12 4v11m-5-4 5 5 5-5M5 20h14"/></svg><span data-ar="تحميل السيرة">Download CV</span></a>
+<button class="burger" id="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="links"><svg viewBox="0 0 22 22"><path d="M2 5h18M2 11h18M2 17h18"/></svg></button>
+</div></header>
+
+<main>
+<style>
+.hero{text-align:center;padding-block:clamp(36px,5vw,64px) clamp(64px,7vw,92px);position:relative}
+.hero h1{font-size:clamp(46px,9.4vw,104px);line-height:1;letter-spacing:-.015em;text-transform:uppercase}
+.hero .deg{font-weight:500;color:var(--soft);margin-bottom:16px}
+.hero h2{font-size:clamp(21px,2.6vw,30px);margin:18px auto 0;max-width:25em}
+.hero .in{max-width:58ch;margin:12px auto 0;color:var(--soft)}
+.star{width:clamp(26px,4vw,44px);position:absolute;inset-inline-end:3%;top:22%;fill:var(--wine);animation:spin 40s linear infinite}
+@keyframes spin{to{transform:rotate(1turn)}}
+@media(max-width:700px){.star{top:16px;inset-inline-end:0}}
+</style>
+<section class="hero wrap">
+<svg class="star" viewBox="-50 -50 100 100" aria-hidden="true"><path d="M0-50 6-15 30-30 15-6 50 0 15 6 30 30 6 15 0 50-6 15-30 30-15 6-50 0-15-6-30-30-6-15Z"/></svg>
+<p class="deg" data-ar="بكالوريوس علوم الحاسب">Bachelor of Science in Computer Science</p>
+<h1 data-ar="طيف آل شري">Taif Al Shari</h1>
+<h2 data-ar="أبني أفكارًا تجمع بين الذكاء والتقنية.">Building ideas at the intersection of intelligence and technology.</h2>
+<p class="in" data-ar="متخصصة في علوم الحاسب بخلفية في الذكاء الاصطناعي والأنظمة الذكية وتطوير البرمجيات.">Computer Science professional with a background in artificial intelligence, intelligent systems and software development.</p>
+</section>
+
+<style>
+.stack{position:relative;isolation:isolate}
+.f{position:relative;pointer-events:none;scroll-margin-top:14px;--tab:210px}
+.f~.f{margin-top:-78px}
+.f>div{position:relative;transform-origin:50% 100%;transition:transform .45s cubic-bezier(.2,.8,.25,1)}
+.f>div>*{pointer-events:auto}
+.f>div::after{content:"";position:absolute;inset:100% 0 -34px;pointer-events:auto}
+.back{position:absolute;inset:32px 0 auto;height:90px;border-radius:14px 14px 0 0;background:color-mix(in srgb,var(--c),#3a2418 18%)}
+.pp{position:absolute;top:0;inset-inline-end:var(--pe,7%);width:min(330px,42%);height:44px;pointer-events:none!important}
+.pp i{position:absolute;bottom:-86px;width:56%;height:112px;background:var(--sheet);border-radius:3px;box-shadow:0 2px 9px #3a241840;overflow:hidden;transition:transform .5s cubic-bezier(.2,.8,.25,1);transform:rotate(var(--r))}
+.pp i:first-child{inset-inline-start:0;--r:-5deg}.pp i:last-child{inset-inline-end:0;--r:4deg}
+.pp img{width:100%;height:100%;object-fit:cover}
+.pp svg{width:100%;height:100%;display:block}
+.tab{position:relative;height:46px;width:var(--tab);margin-inline-start:calc((100% - var(--tab) - 24px)*var(--x) + 12px);margin-bottom:-2px;filter:drop-shadow(0 -2px 3px #3a24182e)}
+.tab b{display:flex;align-items:center;justify-content:center;gap:9px;height:100%;padding-top:3px;font-weight:600;font-size:14.5px;background:var(--c) url(grain.png);clip-path:path("M0 46C13 46 17 40 21 29L26 14C29 5 34 0 44 0H166C176 0 181 5 184 14L189 29C193 40 197 46 210 46Z")}
+.tab{pointer-events:auto}
+.body{position:relative;border-radius:14px;background:var(--c) url(grain.png);box-shadow:0 -3px 9px #3a241824,inset 0 1px #ffffff66;padding-bottom:80px;transition:box-shadow .45s}
+.hd{display:flex;width:100%;align-items:center;gap:16px;min-height:88px;padding:8px clamp(18px,3vw,36px);border:0;background:none;text-align:start}
+.hd h2{font-size:clamp(23px,3.4vw,36px);margin-inline-end:auto}
+.hd span{font-weight:500;font-size:15px}
+.hd svg{width:20px;flex:none;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;transition:transform .4s}
+.open .hd svg{transform:rotate(180deg)}
+.dark{color:#fff4ee}.dark :focus-visible{outline-color:#fff}
+.fold{display:grid;grid-template-rows:0fr;visibility:hidden;transition:grid-template-rows .55s cubic-bezier(.3,.8,.3,1),visibility .55s}
+.fold>div{overflow:hidden}
+.open .fold{grid-template-rows:1fr;visibility:visible}
+.sheet{background:var(--sheet);color:var(--ink);border-radius:5px;margin:4px clamp(10px,2.4vw,28px) 26px;padding:clamp(22px,4vw,48px);box-shadow:0 4px 16px #3a241833}
+.f:not(.open) .hd:active~*{opacity:1}
+@media(hover:hover){
+.f:not(.open):hover>div{transform:perspective(1400px) translateY(-24px) rotateX(-2.5deg)}
+.f:not(.open):hover .body{box-shadow:0 -14px 30px #3a24183d,inset 0 1px #ffffff80}
+.f:not(.open):hover .pp i{transform:translateY(-44px) rotate(var(--r))}.f:not(.open):hover .pp i:first-child{transform:translateY(-32px) rotate(var(--r))}
+.f:hover:not(.open)~.f>div{transform:translateY(9px)}}
+.f:not(.open):has(:active,:focus-visible)>div{transform:translateY(-16px)}.f:not(.open):has(:active,:focus-visible) .pp i{transform:translateY(-34px) rotate(var(--r))}
+.open .pp i{transform:translateY(-26px) rotate(var(--r))}
+@media(max-width:600px){.f~.f{margin-top:-74px}.hd span{display:none}.hd{min-height:80px}.sheet{margin-inline:8px;padding:22px 16px}.pp{width:34%}.f{--x:0!important}.tab{margin-inline-start:10px}.pp{--pe:16px!important;inset-inline:auto 16px}}
+.lead{font:400 clamp(24px,3.2vw,36px)/1.3 var(--serif);max-width:24em}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:22px 48px;margin-top:26px}
+.sk{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:22px 28px;margin-top:32px;padding-top:26px;border-top:1px solid var(--line)}
+.sk h3{font:700 15px/1.4 var(--sans);margin-bottom:6px}.sk p{color:var(--soft)}
+</style>
+<div class="stack wrap" id="stack">
+
+<section class="f" id="about" style="--c:#ebd39a;--x:0"><div>
+<div class="back"></div>
+<div class="pp"><i><svg viewBox="0 0 180 112"><path d="M16 20h70M16 34h146M16 46h138M16 58h146M16 70h96" stroke="#292725" stroke-opacity=".32" stroke-width="3"/></svg></i><i><svg viewBox="0 0 180 112"><path d="M0 0h180v112H0z" fill="#dfa6a0"/><path d="M90 6 95 34 116 22 104 43 132 48 104 53 116 74 95 62 90 90 85 62 64 74 76 53 48 48 76 43 64 22 85 34Z" fill="#54202a"/></svg></i></div>
+<div class="tab"><b><span>01</span><span data-ar="نبذة عني">About me</span></b></div>
+<div class="body">
+<button class="hd" type="button" aria-expanded="false" aria-controls="c1"><h2 data-ar="نبذة عني">A little about me</h2><span data-ar="تعرّف عليّ">Get to know me</span><svg viewBox="0 0 24 24"><path d="m5 9 7 7 7-7"/></svg></button>
+<div class="fold" id="c1"><div><div class="sheet">
+<p class="lead" data-ar="أستمتع بتحويل الأفكار إلى حلول رقمية عملية، وباستكشاف التقنيات الناشئة، وبصنع تجارب لها معنى من خلال التقنية.">I enjoy transforming ideas into practical digital solutions, exploring emerging technologies, and creating meaningful experiences through technology.</p>
+<div class="two"><p data-ar="أحمل درجة البكالوريوس في علوم الحاسب، بمسار أكاديمي في الذكاء الاصطناعي والأنظمة الذكية.">I hold a Bachelor of Science in Computer Science, with an academic background in Artificial Intelligence and Intelligent Systems.</p><p data-ar="تمتد اهتماماتي وخبرتي بين الذكاء الاصطناعي وتعلم الآلة والرؤية الحاسوبية وتطوير البرمجيات والعمليات التقنية، وأجمع فيها بين المعرفة التقنية والحلول الإبداعية.">My interests and experience span artificial intelligence, machine learning, computer vision, software development and technical operations, combining technical knowledge with creative problem-solving.</p></div>
+</div></div></div></div></div></section>
+
+<style>
+.job{display:grid;grid-template-columns:190px 1fr;gap:6px 36px;position:relative;padding-bottom:34px}
+.job .when{font-weight:600}.job .when small{display:block;font-size:14px;font-weight:400;color:var(--soft)}
+.job>div{border-inline-start:2px solid var(--ink);padding-inline-start:28px;position:relative}
+.job>div::before{content:"";position:absolute;inset-inline-start:-8px;top:9px;width:14px;height:14px;border-radius:50%;background:var(--c);border:2px solid var(--ink)}
+.job h3{font-size:clamp(22px,2.6vw,29px)}.job .org{font-weight:600;margin:5px 0 12px}
+.up{width:fit-content;background:var(--c);border-radius:99px;padding:2px 14px;font-weight:600;font-size:14px;margin-bottom:8px}.job li{padding:7px 0;border-top:1px solid var(--line);max-width:70ch}
+@media(max-width:700px){.job{grid-template-columns:1fr}.job>div{padding-inline-start:20px}}
+</style>
+<section class="f" id="experience" style="--c:#dfa6a0;--x:.5;--pe:3%"><div>
+<div class="back"></div>
+<div class="pp"><i><svg viewBox="0 0 180 112"><path d="M26 10v102" stroke="#292725" stroke-width="2"/><g fill="#dfa6a0" stroke="#292725" stroke-width="2"><circle cx="26" cy="22" r="6"/><circle cx="26" cy="60" r="6"/></g><path d="M44 22h96M44 34h70M44 60h84" stroke="#292725" stroke-opacity=".32" stroke-width="3"/></svg></i><i><svg viewBox="0 0 180 112"><path d="M0 0h180v112H0z" fill="#292725"/><path d="m22 22 12 10-12 10M44 44h26" fill="none" stroke="#ebd39a" stroke-width="4"/><path d="M22 62h90M22 74h60" stroke="#fff" stroke-opacity=".4" stroke-width="3"/></svg></i></div>
+<div class="tab"><b><span>02</span><span data-ar="الخبرات">Experience</span></b></div>
+<div class="body">
+<button class="hd" type="button" aria-expanded="false" aria-controls="c2"><h2 data-ar="مسيرتي المهنية">My professional journey</h2><span data-ar="3 أدوار">3 roles</span><svg viewBox="0 0 24 24"><path d="m5 9 7 7 7-7"/></svg></button>
+<div class="fold" id="c2"><div><div class="sheet">
+<article class="job"><p class="when"><span data-ar="سبتمبر 2026 – الآن">September 2026 – Present</span><small data-ar="المملكة العربية السعودية">Saudi Arabia</small></p><div>
+<p class="up" data-ar="ترقية">Promoted</p><h3 data-ar="مسؤولة تشغيل البرامج والمدربين والتقييم الأكاديمي">Program, Trainer Operations &amp; Academic Assessment Officer</h3><p class="org" data-ar="معهد كفاءات الأعمال العالي للتدريب">Kafaat Al Aamal Higher Institute for Training</p>
+<ul><li data-ar="تقييم سير العملية التعليمية والتأكد من تنفيذها بالشكل الصحيح.">Evaluate the training process to make sure it runs as it should.</li><li data-ar="تقييم أداء المدربين والمدربات.">Evaluate trainer performance.</li><li data-ar="تنسيق البرامج التدريبية والجداول والعمليات الأكاديمية.">Coordinate training programs, schedules and academic operations.</li><li data-ar="متابعة حضور المتدربين وأدائهم الأكاديمي وتقييماتهم وتقدمهم.">Monitor trainee attendance, academic performance, assessments and progress.</li><li data-ar="اختبار ودعم منصات التدريب الرقمية وتطبيقات مايكروسوفت.">Test and support digital training platforms and Microsoft applications.</li></ul></div></article>
+<article class="job"><p class="when"><span data-ar="يناير – سبتمبر 2026">January – September 2026</span><small data-ar="المملكة العربية السعودية">Saudi Arabia</small></p><div>
+<h3 data-ar="مدربة ذكاء اصطناعي ومشرفة أكاديمية">AI Trainer &amp; Academic Supervisor</h3><p class="org" data-ar="معهد كفاءات الأعمال العالي للتدريب">Kafaat Al Aamal Higher Institute for Training</p>
+<ul><li data-ar="تقديم تدريب عملي في الذكاء الاصطناعي إلى 66 متدربًا ومتدربة.">Delivered practical AI training to 66 trainees.</li><li data-ar="إعداد المحتوى التدريبي في الذكاء الاصطناعي وتعلم الآلة والرؤية الحاسوبية.">Developed training content in artificial intelligence, machine learning and computer vision.</li><li data-ar="تصميم المناهج التقنية والعروض والأنشطة العملية والتقييمات وبنوك الأسئلة.">Designed technical curricula, presentations, practical activities, assessments and question banks.</li><li data-ar="معالجة أعطال البرامج والأجهزة والاتصال بالشبكة.">Resolved software, hardware and network connectivity issues.</li></ul></div></article>
+<article class="job"><p class="when"><span data-ar="يونيو – أغسطس 2024">June – August 2024</span><small data-ar="تدريب تعاوني">Cooperative training</small></p><div>
+<h3 data-ar="مشرفة خدمات إلكترونية (متدربة)">Electronic Services Supervisor Trainee</h3><p class="org" data-ar="الهيئة الملكية للجبيل وينبع">Royal Commission for Jubail and Yanbu (RCJY)</p>
+<ul><li data-ar="دعم ومتابعة الخدمات الإلكترونية والمنصات الرقمية في إدارة تنمية الموارد البشرية.">Supported and helped monitor electronic services and digital platforms in the Human Resources Development department.</li><li data-ar="مساعدة المستخدمين ومتابعة الطلبات والمساهمة في حل المشكلات التقنية.">Assisted users, followed up on service requests and contributed to resolving technical issues.</li><li data-ar="التنسيق التقني والإداري.">Provided technical and administrative coordination.</li></ul></div></article>
+<div class="sk"><div><h3 data-ar="الذكاء الاصطناعي">Artificial intelligence</h3><p data-ar="تعلم الآلة، الرؤية الحاسوبية، الأنظمة الذكية">Machine learning, computer vision, intelligent systems</p></div><div><h3 data-ar="البرمجة والتطوير">Software and development</h3><p dir="ltr" style="text-align:start">Python, C#, SQL, HTML, CSS, JavaScript</p></div><div><h3 data-ar="البيانات والتحليل">Data and analytics</h3><p data-ar="Microsoft Power BI، تحليل البيانات، تصوير البيانات">Microsoft Power BI, data analysis, data visualization</p></div><div><h3 data-ar="العمليات التقنية">Technical operations</h3><p data-ar="حل الأعطال، اختبار المنصات، دعم البرامج والأجهزة والشبكات">Troubleshooting, platform testing, software, hardware and network support</p></div></div>
+</div></div></div></div></div></section>
+
+<style>
+.pj{display:grid;grid-template-columns:1.15fr 1fr;gap:24px clamp(24px,4vw,52px);align-items:center;padding-block:clamp(28px,4vw,48px);border-top:1px solid var(--line)}
+.pj:first-child{border:0;padding-top:0}.pj:last-child{padding-bottom:0}
+.pj:nth-child(even)>figure{order:2}
+.pj figure{margin:0}.pj .shot{border-radius:6px;overflow:hidden;box-shadow:0 8px 24px #29272533;aspect-ratio:16/10;background:#0b0d1c;position:relative}
+.shot img,.shot svg,.shot canvas{width:100%;height:100%;object-fit:cover;position:absolute;inset:0;display:block}
+.shots{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:8px}.shots img{width:100%;height:100%;object-fit:cover}.shots button{padding:0;border:2px solid transparent;border-radius:5px;overflow:hidden;background:none;aspect-ratio:16/10}.shots [aria-pressed=true]{border-color:var(--ink)}
+figcaption{font-size:13.5px;color:var(--soft);margin-top:9px}
+.pj h3{font-size:clamp(29px,4vw,44px)}.pj .tg{font-size:18px;font-weight:600;margin:4px 0 12px}
+.pj dl{display:grid;grid-template-columns:auto 1fr;gap:7px 18px;margin:18px 0 20px;font-size:15px}.pj dt{font-weight:700}.pj dd{color:var(--soft)}
+.go{display:flex;flex-wrap:wrap;gap:8px 20px;align-items:center}.go a:not(.btn){font-weight:600;min-height:44px;display:flex;align-items:center}
+@media(max-width:760px){.pj{grid-template-columns:1fr}.pj:nth-child(even)>figure{order:0}}
+#fog{touch-action:pan-y;cursor:crosshair}
+.mir{position:absolute;inset:0;display:grid;place-items:center;font:700 clamp(28px,5vw,46px) "Amiri",serif;color:#ffd27f;background:radial-gradient(circle at 50% 40%,#1d4a60,#05070a)}
+</style>
+<section class="f" id="projects" style="--c:#a8be9a;--x:0"><div>
+<div class="back"></div>
+<div class="pp"><i><img src="sadeem-cover.jpg" alt=""></i><i><img src="sadeem-draw.jpg" alt=""></i></div>
+<div class="tab"><b><span>03</span><span data-ar="المشاريع">Projects</span></b></div>
+<div class="body">
+<button class="hd" type="button" aria-expanded="false" aria-controls="c3"><h2 data-ar="مشاريع مختارة">Selected projects</h2><span data-ar="5 مشاريع">5 projects</span><svg viewBox="0 0 24 24"><path d="m5 9 7 7 7-7"/></svg></button>
+<div class="fold" id="c3"><div><div class="sheet">
+
+<article class="pj"><figure><div class="shot"><img src="sadeem-cover.jpg" alt="Sadeem home screen: hand-drawn glowing stars in a night sky"></div><div class="shots"><button type="button" aria-pressed="false" data-s="sadeem-draw.jpg" aria-label="Drawing screen"><img src="sadeem-draw.jpg" alt=""></button><button type="button" aria-pressed="false" data-s="sadeem-release.jpg" aria-label="Writing screen"><img src="sadeem-release.jpg" alt=""></button><button type="button" aria-pressed="false" data-s="sadeem-explore.jpg" aria-label="Discovery screen"><img src="sadeem-explore.jpg" alt=""></button></div></figure>
+<div><h3 data-ar="سَدِيم">Sadeem</h3><p class="tg" data-ar="رسالة منك، قد تصل إلى غريب.">A message from you, that may reach a stranger.</p>
+<p data-ar="كون رقمي مشترك: ترسم نجمتك، تكتب رسالة بداخلها، وتطلقها في السماء، ثم تكتشف نجومًا تركها غرباء. بدون اسم وبدون حساب.">A shared digital universe. You draw a star, write a message inside it and release it into the sky, then discover stars left by strangers. No name, no account.</p>
+<dl><dt data-ar="دوري">My role</dt><dd data-ar="تصميم وتطوير مستقل من الفكرة إلى الإطلاق">Designed and developed independently, from concept to launch</dd><dt data-ar="التقنيات">Built with</dt><dd dir="ltr" style="text-align:start">JavaScript, Canvas 2D, Web Audio API, Vite, Supabase (PostgreSQL), Cloudflare Pages</dd><dt data-ar="الجودة">Quality</dt><dd data-ar="258 اختبارًا لقاعدة البيانات، وصلاحيات على مستوى الصف">258 database tests and Row Level Security</dd></dl>
+<p class="go"><a class="btn" href="https://sadeem-5fw.pages.dev/" target="_blank" rel="noopener" data-ar="جرّب سديم">Open Sadeem</a><a href="https://github.com/TaifAlshari/sadeem" target="_blank" rel="noopener">GitHub</a></p></div></article>
+
+<article class="pj"><figure><div class="shot" style="background:#dfe6d8"><svg viewBox="0 0 320 200" role="img" aria-label="Illustration of hand landmarks"><g id="hand"></g></svg></div><div class="shots"><button type="button" aria-pressed="false" data-s="nafhamk-home.jpg" aria-label="Nafhamk home page"><img src="nafhamk-home.jpg" alt=""></button></div><figcaption data-ar="رسم توضيحي، وتحته الصفحة الرئيسية للمنصة">Illustration, with the platform’s home page below</figcaption></figure>
+<div><h3 data-ar="نفهمك">Nafhamk</h3><p class="tg" data-ar="من لغة الإشارة إلى نص.">From sign language to text.</p>
+<p data-ar="مشروع تخرج جماعي للتعرف على لغة الإشارة العربية، يحوّل صور الإشارات إلى نص مكتوب.">A team graduation project for Arabic sign-language recognition that converts images of signs into written text.</p>
+<dl><dt data-ar="دوري">My role</dt><dd data-ar="تدريب نموذج CNN وتقييمه، والعمل على قواعد البيانات">Trained and evaluated the CNN model, and worked on the project’s databases</dd><dt data-ar="التقنيات">Built with</dt><dd dir="ltr" style="text-align:start">Python, TensorFlow, CNN, OpenCV, SQL</dd><dt data-ar="البيانات">Dataset</dt><dd data-ar="أنشأ الفريق مجموعة بيانات خاصة لإضافة كلمات جديدة بلغة الإشارة">The team built its own dataset to add new signed words</dd></dl></div></article>
+
+<article class="pj"><figure><div class="shot"><img src="tatamman-dashboard.jpg" alt="Tatamman dashboard in Arabic: live pulse, oxygen, temperature, panic attack patterns and emergency status"></div><div class="shots"><button type="button" aria-pressed="false" data-s="tatamman-login.jpg" aria-label="Tatamman sign-in screen"><img src="tatamman-login.jpg" alt=""></button></div><figcaption data-ar="واجهة النموذج الأولي ببيانات تجريبية">Prototype interface with demo data</figcaption></figure>
+<div><h3 data-ar="تطمّن">Tatamman</h3><p class="tg" data-ar="فكرة لمتابعة صحة المريض ومن يرعاه.">A health-monitoring concept for patients and their guardians.</p>
+<p data-ar="نموذج أولي لموقع طُوّر من خلال حاضنة جامعة الملك خالد. تعرض لوحته المؤشرات الحيوية وأنماط نوبات الهلع وحالة الطوارئ، بالعربية والإنجليزية. يعتمد على بيانات من Kaggle، أما جهاز الاستشعار الذي صُمم الموقع من أجله فلم يُنفّذ.">A web prototype developed through the King Khalid University incubator. Its dashboard presents vital signs, panic-attack patterns and emergency status, in Arabic and English. It uses data from Kaggle; the sensor device it was designed around has not been built.</p>
+<dl><dt data-ar="دوري">My role</dt><dd data-ar="تصميم الموقع وتطويره بشكل مستقل">Designed and built the website independently</dd><dt data-ar="البيانات">Data</dt><dd>Kaggle</dd></dl></div></article>
+
+<article class="pj"><figure><div class="shot"><div class="mir" lang="ar" dir="rtl">المرآة المتبخرة</div><canvas id="fog" aria-label="Fogged glass you can wipe with the pointer"></canvas></div><figcaption data-ar="امسح الضباب بالمؤشر أو بإصبعك">Wipe the fog with your pointer or finger</figcaption></figure>
+<div><h3 data-ar="المرآة المتبخرة">Foggy Mirror</h3><p class="tg" data-ar="انفخ على الشاشة، ثم اكتب بإصبعك.">Breathe on the screen, then write with your finger.</p>
+<p data-ar="تجربة في المتصفح تحوّل الكاميرا إلى مرآة: المايكروفون يلتقط النفخ فيتكوّن الضباب، وتتبّع اليد يتيح لإصبع السبابة أن يمسحه ويكتب عليه.">A browser experience that turns the camera into a mirror. The microphone detects your breath to build up fog, and hand tracking lets your index finger wipe it away and write.</p>
+<dl><dt data-ar="التقنيات">Built with</dt><dd dir="ltr" style="text-align:start">JavaScript, MediaPipe Hands, Web Audio API, Canvas</dd></dl>
+<p class="go"><a class="btn" href="https://taifalshari.github.io/foggy-mirror/" target="_blank" rel="noopener" data-ar="جرّب المرآة">Try the mirror</a><a href="https://github.com/TaifAlshari/foggy-mirror" target="_blank" rel="noopener">GitHub</a></p></div></article>
+
+<article class="pj"><figure><div class="shot"><img src="tot-cover.jpg" alt="TOT Game cover: the character Snta in a pink pixel-art world"></div><div class="shots"><button type="button" aria-pressed="false" data-s="tot-1.jpg" aria-label="Pink level"><img src="tot-1.jpg" alt=""></button><button type="button" aria-pressed="false" data-s="tot-2.jpg" aria-label="Fire obstacle"><img src="tot-2.jpg" alt=""></button><button type="button" aria-pressed="false" data-s="tot-3.jpg" aria-label="Stone level"><img src="tot-3.jpg" alt=""></button></div></figure>
+<div><h3 data-ar="لعبة TOT">TOT Game</h3><p class="tg" data-ar="اجمع الفواكه لتصل إلى الكرزة.">Collect the fruit to reach the cherry.</p>
+<p data-ar="لعبة منصات ثنائية الأبعاد بطلتها شخصية اسمها Snta. يجمع اللاعب الفواكه ويتجنب النار والسقوط، ويعبر منصات متحركة ونقاط حفظ حتى يصل إلى الجائزة.">A 2D platform game starring a character called Snta. Players gather fruit, avoid fire and falls, and cross moving platforms and checkpoints on the way to the prize.</p>
+<dl><dt data-ar="الفريق">Team</dt><dd data-ar="مشروع جامعي من أربع طالبات">University project by a team of four</dd><dt data-ar="دوري">My role</dt><dd data-ar="بناء إحدى مراحل اللعبة وتصميم الشخصية في Unity">Built one of the game’s levels and designed the character in Unity</dd><dt data-ar="التقنيات">Built with</dt><dd dir="ltr" style="text-align:start">Unity, C#</dd></dl></div></article>
+</div></div></div></div></div></section>
+
+<style>
+.edu{display:grid;grid-template-columns:1.2fr 1fr;gap:28px 56px;align-items:end}
+.edu h3{font-size:clamp(30px,4.6vw,50px)}.edu .u{font-weight:600;font-size:18px;margin-bottom:12px}
+.gpa{font:400 clamp(72px,12vw,128px)/.95 var(--serif);font-variant-numeric:lining-nums}.gpa small{font-size:.28em}
+@media(max-width:700px){.edu{grid-template-columns:1fr}}
+</style>
+<section class="f" id="education" style="--c:#a9bcd8;--x:.5;--pe:3%"><div>
+<div class="back"></div>
+<div class="pp"><i><svg viewBox="0 0 180 112"><path d="M90 12 160 38 90 64 20 38Z" fill="#292725"/><path d="M52 52v26c20 14 56 14 76 0V52L90 66Z" fill="#54202a"/><path d="M150 42v30" stroke="#d9b45c" stroke-width="3"/></svg></i><i><svg viewBox="0 0 180 112"><text x="22" y="62" font-family="Playfair Display,serif" font-size="52" fill="#292725">4.99</text></svg></i></div>
+<div class="tab"><b><span>04</span><span data-ar="التعليم">Education</span></b></div>
+<div class="body">
+<button class="hd" type="button" aria-expanded="false" aria-controls="c4"><h2 data-ar="التعليم">Education</h2><span data-ar="دفعة 2025">Class of 2025</span><svg viewBox="0 0 24 24"><path d="m5 9 7 7 7-7"/></svg></button>
+<div class="fold" id="c4"><div><div class="sheet edu">
+<div><p class="u" data-ar="جامعة الملك خالد">King Khalid University</p><h3 data-ar="بكالوريوس علوم الحاسب">Bachelor of Science in Computer Science</h3><p style="margin-top:16px" data-ar="التخصص: الذكاء الاصطناعي والأنظمة الذكية. سنة التخرج 2025.">Specialization in Artificial Intelligence and Intelligent Systems. Graduated 2025.</p></div>
+<div><p class="gpa" dir="ltr" style="text-align:start">4.99<small> / 5.00</small></p><p style="margin-top:12px;font-weight:600" data-ar="المعدل التراكمي، مع مرتبة الشرف الأولى">GPA, First Class Honors</p></div>
+</div></div></div></div></div></section>
+
+<style>
+.certs{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,270px),1fr));gap:18px}
+.certs li{background:#fff;border:1px solid #54202a40;outline:1px solid #54202a26;outline-offset:-8px;padding:28px 26px 24px;display:flex;flex-direction:column;min-height:210px;box-shadow:0 3px 10px #3a24181f}
+.certs svg{width:30px;margin-bottom:14px;fill:#54202a}
+.certs h3{font-size:22px;margin-bottom:auto;padding-bottom:16px}.certs p{font-weight:600;font-size:15px}.certs small{font-size:14px;color:var(--soft)}
+</style>
+<section class="f" id="certifications" style="--c:#54202a;--x:0"><div>
+<div class="back"></div>
+<div class="pp"><i><svg viewBox="0 0 180 112"><path d="M8 8h164v110H8z" fill="none" stroke="#54202a"/><path d="M50 26h80M34 42h112" stroke="#292725" stroke-opacity=".4" stroke-width="3"/><circle cx="90" cy="72" r="14" fill="#54202a"/></svg></i><i><svg viewBox="0 0 180 112"><path d="M8 8h164v110H8z" fill="none" stroke="#d9b45c" stroke-width="2"/><path d="M24 28h90M24 42h60" stroke="#292725" stroke-opacity=".4" stroke-width="3"/><circle cx="140" cy="46" r="15" fill="#d9b45c"/></svg></i></div>
+<div class="tab dark"><b><span>05</span><span data-ar="الشهادات">Certifications</span></b></div>
+<div class="body dark">
+<button class="hd" type="button" aria-expanded="false" aria-controls="c5"><h2 data-ar="الشهادات والتطوير المهني">Certifications and development</h2><span data-ar="6 برامج">6 programs</span><svg viewBox="0 0 24 24"><path d="m5 9 7 7 7-7"/></svg></button>
+<div class="fold" id="c5"><div><div class="sheet"><ul class="certs" id="certs"></ul></div></div></div></div></div></section>
+</div>
+
+<style>
+.contact{background:#292725;color:#f7f2e9;position:relative;z-index:2;margin-top:-44px;border-radius:26px 26px 0 0;padding-block:clamp(52px,7vw,92px) 34px}
+.contact h2{font-size:clamp(34px,6vw,68px)}.contact .p{max-width:56ch;margin:18px 0 30px;color:#d9d1c5}
+.ways{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:0 28px}
+.ways a{display:block;padding:18px 0;border-top:1px solid #ffffff3d;text-decoration:none}.ways b{display:block;font:400 25px/1.4 var(--serif)}.ways span{font-size:15px;color:#d9d1c5}.ways a:hover b{text-decoration:underline}
+.contact :focus-visible{outline-color:#ebd39a}
+.end{margin-top:46px;font-size:14px;color:#bdb4a7}
+.dock{display:none}
+@media(max-width:820px){.contact{padding-bottom:110px}.dock{position:fixed;z-index:40;bottom:max(14px,env(safe-area-inset-bottom));inset-inline:0;margin:auto;width:max-content;display:flex;gap:4px;padding:6px;border-radius:99px;background:#eadfd3;box-shadow:0 6px 22px #29272547}.dock a{display:flex;align-items:center;gap:8px;min-height:44px;padding:0 18px;border-radius:99px;font-weight:600;font-size:15px;text-decoration:none;white-space:nowrap}.dock .cv{background:var(--ink);color:#fff}}
+#toast{position:fixed;z-index:60;inset-inline:16px;bottom:84px;margin:auto;width:fit-content;max-width:420px;background:var(--sheet);border:1px solid var(--ink);border-radius:8px;padding:14px 20px;box-shadow:0 8px 26px #29272540}
+</style>
+</main>
+<footer class="contact" id="contact"><div class="wrap">
+<h2 data-ar="لنصنع شيئًا له معنى.">Let’s create something meaningful.</h2>
+<p class="p" data-ar="يسعدني التواصل مع المختصين في التقنية، واستكشاف المشاريع المبتكرة، ومناقشة الفرص في الذكاء الاصطناعي وتطوير البرمجيات.">I’m open to connecting with technology professionals, exploring innovative projects, and discussing opportunities in artificial intelligence and software development.</p>
+<div class="ways" id="ways"><a href="https://www.linkedin.com/in/taif-al-shari-978aa4322" target="_blank" rel="noopener"><b data-ar="لينكدإن">LinkedIn</b><span dir="ltr">taif-al-shari-978aa4322</span></a><a href="https://github.com/TaifAlshari" target="_blank" rel="noopener"><b>GitHub</b><span dir="ltr">TaifAlshari</span></a></div>
+<p class="end" data-ar="طيف آل شري، 2026">Taif Al Shari, 2026</p>
+</div></footer>
+<div class="dock"><a href="#contact"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><span data-ar="تواصل">Contact</span></a><a class="cv" href="#"><svg viewBox="0 0 24 24"><path d="M12 4v11m-5-4 5 5 5-5M5 20h14"/></svg><span data-ar="تحميل السيرة">Download CV</span></a></div>
+<div id="toast" role="status" hidden></div>
+
+<script>
+{
+// ---- Edit here ----
+const CV = 'Taif_AlShari_CV.pdf';      // CV file name placed beside this page, e.g. 'Taif-Al-Shari-CV.pdf'
+const EMAIL = 'teefshari@gmail.com';   // shown in the contact section once filled
+const CERTS = [     // [title, title in Arabic, issuer, issuer in Arabic, date, date in Arabic, verification link, 1 if training without a certificate]
+ ['Microsoft Power BI Data Analyst Professional Certificate','شهادة محلل بيانات Microsoft Power BI الاحترافية','Microsoft and Coursera','Microsoft و Coursera','July 2025','يوليو 2025',''],
+ ['McKinsey.org Forward Program','برنامج Forward من McKinsey.org','McKinsey &amp; Company','McKinsey &amp; Company','2026','2026',''],
+ ['Mathematics of AI','رياضيات الذكاء الاصطناعي','King Khalid University AI Center','مركز الذكاء الاصطناعي بجامعة الملك خالد','May 2026','مايو 2026',''],
+ ['AI Specialization, Stage 1','التخصص في الذكاء الاصطناعي، المرحلة الأولى','KAUST Academy','أكاديمية كاوست','Training completed, 2026','تدريب مكتمل، 2026','',1],
+ ['Microsoft Office Specialist (MOS)','أخصائي مايكروسوفت أوفيس (MOS)','King Khalid University','جامعة الملك خالد','2024','2024',''],
+ ['IBM Skills Development Programs','برامج تطوير المهارات من IBM','IBM, via Coursera','IBM عبر Coursera','2024–2025','2024–2025','']];
+// -------------------
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)],root=document.documentElement;
+$('#certs').innerHTML=CERTS.map(c=>`<li><svg viewBox="0 0 24 24" aria-hidden="true">${c[7]?'<path d="M11 6C8 4 5 4 2 5v14c3-1 6-1 9 1Z"/><path d="M13 6c3-2 6-2 9-1v14c-3-1-6-1-9 1Z" opacity=".55"/>':'<path d="m8 13-2 9 6-3 6 3-2-9Z" opacity=".55"/><circle cx="12" cy="8" r="7"/><circle cx="12" cy="8" r="3.4" fill="#ebd39a"/>'}</svg><h3 data-ar="${c[1]}">${c[0]}</h3><p data-ar="${c[3]}">${c[2]}</p>${c[4]?`<small data-ar="${c[5]}">${c[4]}</small>`:''}${c[6]?`<a href="${c[6]}" target="_blank" rel="noopener" data-ar="التحقق من الشهادة">Verify</a>`:''}</li>`).join('');
+if(EMAIL)$('#ways').insertAdjacentHTML('afterbegin',`<a href="mailto:${EMAIL}"><b data-ar="البريد">Email</b><span dir="ltr">${EMAIL}</span></a>`);
+
+// language
+const tr=$$('[data-ar]');tr.forEach(e=>e.dataset.en=e.textContent);
+const setLang=l=>{root.lang=l;root.dir=l==='ar'?'rtl':'ltr';tr.forEach(e=>e.textContent=e.dataset[l]);const b=$('#lang');b.textContent=l==='ar'?'English':'العربية';b.lang=l==='ar'?'en':'ar';try{localStorage.setItem('lang',l)}catch{}};
+$('#lang').onclick=()=>setLang(root.lang==='ar'?'en':'ar');
+try{if(localStorage.getItem('lang')==='ar')setLang('ar')}catch{}
+
+// folders: one open at a time
+const fs=$$('.f');
+const show=(f,on)=>{f.classList.toggle('open',on);f.querySelector('.hd').setAttribute('aria-expanded',on)};
+const calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const open=f=>{const was=fs.find(x=>x!==f&&x.classList.contains('open'));
+ if(was){const c=was.querySelector('.fold'),y=f.getBoundingClientRect().top;c.style.transition='none';show(was,false);c.offsetHeight;c.style.transition='';scrollBy({top:f.getBoundingClientRect().top-y,behavior:'instant'})}
+ show(f,true);setTimeout(()=>f.scrollIntoView({behavior:calm?'auto':'smooth',block:'start'}),60);if(f.id==='projects')setTimeout(fogUp,80)};
+fs.forEach(f=>{const t=()=>f.classList.contains('open')?show(f,false):open(f);f.querySelector('.hd').onclick=t;f.querySelector('.tab').onclick=t;f.querySelector('.tab').style.cursor='pointer'});
+const go=()=>{const f=fs.find(x=>'#'+x.id===location.hash);if(f&&!f.classList.contains('open'))open(f)};
+$$('a[href="#projects"]').forEach(a=>a.addEventListener('click',()=>{if(location.hash==='#projects')go()}));
+
+// menu
+const menu=on=>{$('#links').classList.toggle('on',on);$('#burger').setAttribute('aria-expanded',on)};
+$('#burger').onclick=()=>menu(!$('#links').classList.contains('on'));$('#links').onclick=()=>menu(false);
+
+// CV
+let tt;$$('.cv').forEach(a=>{if(CV){a.href=CV;a.setAttribute('download','');}else a.onclick=e=>{e.preventDefault();const t=$('#toast');t.textContent=root.lang==='ar'?'ملف السيرة الذاتية سيُضاف قريبًا.':'The CV file will be added soon.';t.hidden=false;clearTimeout(tt);tt=setTimeout(()=>t.hidden=true,3500)}});
+
+// screenshots: a thumbnail covers the main picture, a second press brings it back
+$$('.shots').forEach(g=>g.onclick=e=>{const b=e.target.closest('button');if(!b)return;const on=b.getAttribute('aria-pressed')!=='true',box=g.previousElementSibling;
+ g.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',on&&x===b));box.querySelector('.ov')?.remove();
+ if(on){const i=new Image();i.className='ov';i.src=b.dataset.s;i.alt=b.getAttribute('aria-label');box.append(i)}});
+
+// Nafhamk: hand landmarks
+const P=[[160,184],[128,166],[106,142],[90,120],[76,102],[136,104],[130,70],[127,48],[124,28],[158,98],[158,62],[158,38],[158,16],[179,103],[184,70],[187,48],[190,28],[198,114],[208,90],[215,72],[221,56]],
+B=[[0,1,2,3,4],[0,5,6,7,8],[9,10,11,12],[13,14,15,16],[0,17,18,19,20],[5,9,13,17]],ln=a=>a.map(i=>P[i]).join(' ');
+$('#hand').innerHTML=`<g fill="none" stroke="#dfa6a0" stroke-width="27" stroke-linecap="round" stroke-linejoin="round">${B.slice(0,5).map(a=>`<polyline points="${ln(a)}"/>`).join('')}</g><polygon points="${ln([0,1,5,9,13,17])}" fill="#dfa6a0" stroke="#dfa6a0" stroke-width="27" stroke-linejoin="round"/><g fill="none" stroke="#54202a" stroke-width="2">${B.map(a=>`<polyline points="${ln(a)}"/>`).join('')}</g>${P.map(p=>`<circle cx="${p[0]}" cy="${p[1]}" r="4" fill="#fffcf6" stroke="#54202a" stroke-width="2"/>`).join('')}`;
+
+// Foggy Mirror: wipeable glass
+const cv=$('#fog'),cx=cv.getContext('2d');let last=null;
+function fogUp(){const w=cv.clientWidth,h=cv.clientHeight;if(!w||cv.width===w)return;cv.width=w;cv.height=h;cx.fillStyle='rgba(214,226,232,.93)';cx.fillRect(0,0,w,h);cx.globalCompositeOperation='destination-out';cx.lineCap='round';cx.lineWidth=w/11;cx.beginPath();for(let i=0;i<=40;i++){const x=w*(.18+.64*i/40),y=h*(.52+.13*Math.sin(i/40*9));i?cx.lineTo(x,y):cx.moveTo(x,y)}cx.stroke()}
+cv.onpointermove=e=>{const p=[e.offsetX,e.offsetY];cx.beginPath();cx.moveTo(...(last||p));cx.lineTo(...p);cx.stroke();last=p};cv.onpointerleave=cv.onpointerup=()=>last=null;
+const ro=new ResizeObserver(fogUp);ro.observe(cv);
+addEventListener('hashchange',go);go();
+}
+</script>
+</body>
+</html>
